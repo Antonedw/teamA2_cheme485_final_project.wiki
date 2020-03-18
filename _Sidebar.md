@@ -13,16 +13,16 @@
 * [Appendix]
 * [Equations]
 
-[Letter of Transmittal]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Letter-of-Transmittal
-[Title Page]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Title-Page
-[Abstract]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Abstract
+[Letter of Transmittal]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.0-Letter-of-Transmittal
+[Title Page]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.1-Title-Page
+[Abstract]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.2-Abstract
 [Table of Contents]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Table-of-contents
-[Introduction]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Introduction
-[Results]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Results
-[Discussion]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Discussion
-[Conclusions]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Conclusion
-[Recommendations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Recommendations
-[References]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/References
+[Introduction]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/1.0-Introduction
+[Results]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/2.0-Results
+[Discussion]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion
+[Conclusions]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusion
+[Recommendations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/5.0-Recommendations
+[References]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/6.0-References
 [Other Sections]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Other-Sections
 [Appendix]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Appendix
 [Equations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Equations
