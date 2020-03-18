@@ -1,17 +1,27 @@
-Introduction
+0.0 Letter of Transmittal 
 
-Results
+0.1 Title Page 
 
-Discussion
+0.2 Abstract 
 
-Conclusions
+1.0 Introduction 
 
-Recommendations
+2.0 Results 
 
-References
+2.1 Process Flow Diagram 
 
-Other Sections
+2.2 Stream Tables 
 
-Appendix
+2.3 Manufacturing Cost 
 
-Equations
+2.4 Investment Summary 
+
+2.5 Equipment Summary 
+
+3.0 Discussion 
+
+4.0 Conclusion 
+
+5.0 Recommendations 
+
+6.0 References 
