@@ -33,7 +33,7 @@ In order to achieve the specifications for the products, we built a plant that i
 
 **Table 2:** Simulated Flow Summary Table for Cumene Production at Design Conditions, Unit 800 <br> 
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_imp_ST_pt1.png" width=1500> <br>
-
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_imp_ST_pt2.png" width=1500> <br>
 
 ## Final Stream Table
 
