@@ -1,6 +1,6 @@
 # Contents
-* [Letter of Transmittal]
-* [Title Page]
+[Letter of Transmittal]
+[Title Page]
 * [Abstract]
 * [Table of Contents]
 * [Introduction]
