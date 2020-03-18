@@ -39,7 +39,7 @@ In order to achieve the specifications for the products, we built a plant that i
 
 **Table 3:** Simulated Flow Summary Table for Cumene Production After Change in Propylene Manufacturer, Unit 800 (estimated as 10% impurity of propane) <br>
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_imp_ST_pt1.png" width=1500> <br>
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_imp_ST_pt2r.png" width=650> <br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_imp_ST_pt2r.png" width=620> <br>
 
 **Table 4:** Simulated Flow Summary Table for Cumene Production After Change in Propylene Manufacturer and Increased in Reflux Rate, Unit 800 <br>
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_reflux_imp_ST_pt1.png" width=1500> <br>
