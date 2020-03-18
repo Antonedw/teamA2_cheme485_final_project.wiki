@@ -1,24 +1,26 @@
 0.0 Letter of Transmittal 
 
-0.1 Title Page 
+>0.1 Title Page 
 
-0.2 Abstract 
+>0.2 Abstract 
 
 1.0 Introduction 
 
 2.0 Results 
 
-2.1 Process Flow Diagram 
+>2.1 Process Flow Diagram 
 
-2.2 Stream Tables 
+>2.2 Stream Tables 
 
-2.3 Manufacturing Cost 
+>2.3 Manufacturing Cost 
 
-2.4 Investment Summary 
+>2.4 Investment Summary 
 
-2.5 Equipment Summary 
+>2.5 Equipment Summary 
 
 3.0 Discussion 
+``>3.1 Reactor Optimization
+
 
 4.0 Conclusion 
 
