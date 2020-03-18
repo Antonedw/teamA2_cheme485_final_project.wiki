@@ -4,8 +4,10 @@
 
 **Figure 1:** Process Flow Diagram for the Production of Cumene Process (Unit 800)
 
-# Stream Tables:
+# Stream Tables
 
-## Initial Stream Table:
+## Initial Stream Table
 
-## Final Stream Table:
+## Final Stream Table
+
+# Manufacturing cost summary
