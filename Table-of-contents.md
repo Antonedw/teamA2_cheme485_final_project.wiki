@@ -20,9 +20,11 @@
 
 3.0 Discussion 
 
-***
 >3.1 Reactor Optimization
 
+>3.2 Distillation Column Optimization
+
+> 3.3 Utilities and Costing
 
 4.0 Conclusion 
 
