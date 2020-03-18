@@ -33,21 +33,21 @@ In order to achieve the specifications for the products, we built a plant that i
 
 **Table 2:** Simulated Flow Summary Table for Cumene Production at Design Conditions, Unit 800 <br> 
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_imp_ST_pt1.png" width=1500> <br>
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_imp_ST_pt2r.png" width=1500> <br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_imp_ST_pt2r.png" width=700> <br>
 
 ## Final Stream Table
 
 **Table 3:** Simulated Flow Summary Table for Cumene Production After Change in Propylene Manufacturer, Unit 800 (estimated as 10% impurity of propane) <br>
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_imp_ST_pt1.png" width=1500> <br>
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_imp_ST_pt2r.png" width=1500> <br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_imp_ST_pt2r.png" width=700> <br>
 
 **Table 4:** Simulated Flow Summary Table for Cumene Production After Change in Propylene Manufacturer and Increased in Reflux Rate, Unit 800 <br>
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_reflux_imp_ST_pt1.png" width=1500> <br>
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_reflux_imp_ST_pt2r.png" width=1500> <br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_reflux_imp_ST_pt2r.png" width=700> <br>
 
 **Table 5:** Simulated Flow Summary Table for Cumene Production after optimization of the plant, Unit 800 <br> 
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Opt_Imp_ST_pt1.png" width=1500> <br>
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Opt_Imp_ST_pt2r.png" width=1500> <br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Opt_Imp_ST_pt2r.png" width=700> <br>
 
 # Manufacturing Cost Summary
 
