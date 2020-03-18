@@ -1,0 +1,2 @@
+- talk about motivation we made when iterating 
+- 
