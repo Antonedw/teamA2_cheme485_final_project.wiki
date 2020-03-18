@@ -1,2 +1,2 @@
 # Process Flow Diagram
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/465_Final_PFD_NonASPEN.PNG" width=300>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/465_Final_PFD_NonASPEN.PNG" width=3000>
