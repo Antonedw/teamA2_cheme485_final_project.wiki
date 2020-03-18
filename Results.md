@@ -25,7 +25,7 @@
 **Table 3:** Simulated Flow Summary Table for Cumene Production after changed in Propylene Manufacturer, Unit 800 <br> 
 
 
-**Table 3:** Simulated Flow Summary Table for Cumene Production after changed in Propylene Manufacturer, Unit 800 <br> 
+**Table 4:** Simulated Flow Summary Table for Cumene Production after Optimization of the Plant, Unit 800 <br> 
 # Manufacturing Cost Summary
 
 **Capital Costs** **This is all I plan to do so check it over - Bri ** <br>
