@@ -1,4 +1,18 @@
-# Process Flow Diagram
+# Process Description:
+In order to achieve the specifications for the products, we built a plant that is able to make 99% pure cumene with byproducts from Benzene and Propylene. The PFD below is divided into five main sections:
+
+* **Reactor Feed Preparation:** the liquids benzene and propylene come into the plant and are pressurized through pump P-801 and P-802 respectively to a pressure of 31.5 bar. The two liquids are then heated by the heat exchanger E-801 where they are vaporized and heated to a temperature of 214 C. After that, the mixture is fed into the heater H-801 where the temperature is raised even higher to a final temperature of 350 C. 
+
+* **Reactor:** The mixture from heater H-801 is fed into the single-pass reactor R-801 where benzene and propylene are converted into cumene with a conversion rate of 87.5% and a byproduct p-DIPB.
+
+* **Separation Feed Preparation:** The vapor coming out of the reactor is fed into a cooler E-802 with a valve where the vapor is cooled down to a temperature of 90 C and a pressure of 1.75 bar.  
+
+* **Separator:** The fluid coming out of the cooler E-802 is fed into a phase separator V-802 where the vapor phase is used as fuel gas and the liquid is fed into the first distillation column T-801. In T-801, most of the benzene is separated from the mixture in the distillate and the rest of the mixture is sent to the second distillation column T-802. In T-802, cumene is separated from the mixture with a 99% purity, and the bottom product, P-DIP is also used as fuel.
+
+* **Recycle:** The benzene leaving T-801 is recycled back into vessel V-801 where it is mixed with the benzene coming from the tank. 
+
+
+## Process Flow Diagram
 
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485%20PFD%20Part%202.png" width=6000> <br>
 <img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485%20PFD%20Part%201.png" width=6000> <br>
