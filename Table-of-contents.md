@@ -19,7 +19,9 @@
 >2.5 Equipment Summary 
 
 3.0 Discussion 
-``>3.1 Reactor Optimization
+
+***
+>3.1 Reactor Optimization
 
 
 4.0 Conclusion 
