@@ -111,5 +111,5 @@ The CAPCOST sheet used to make these estimations is provided [here](https://gith
 
 # Equipment Summary
 
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/equipment_summary_p1.png" width = 6000><br>
-<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/equipment_summary_p2.png" width = 6000><br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/Equip_sum1.png" width = 6000><br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/Equip_sum2.png" width = 6000><br>
