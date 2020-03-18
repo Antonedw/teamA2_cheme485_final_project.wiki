@@ -8,6 +8,8 @@
 # Stream Tables
 
 ## Initial Stream Table
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_Imp_pt1.png" width=300> <br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/485_Baseline_No_Imp_pt2.png" width=300> <br>
 
 ## Final Stream Table
 
