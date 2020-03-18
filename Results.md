@@ -21,6 +21,15 @@ In order to achieve the specifications for the products, we built a plant that i
 
 # Stream Tables
 
+Table 1 represents the flow summary table for cumene production at the design condition that the book is offering. It is important to note that the plant was able to produce 11.08 tonnes/h of cumene with a purity of 99.5% wt.  We used Aspen in our attempt to mimic the stream tables from the book. Table 2 represents our simulation of the design conditions that are represented in the book. We were able to produce 91.03 tonnes/h of 99.5 %wt.
+
+The company six months ago changed its manufacturer for its catalyst, and they did not see any change in the production of cumene. This is telling us that the catalyst in the plant is working as well as the previous catalyst the plant used to use. 
+The plant started seeing changes after they changed the provider for propylene. We made different changes in our propylene fed into the reactor to see if our simulation would match the problems that the plant is facing. After different iterations, it seems like the plant is receiving propylene with containing 10% mol of propane while the previous provider was giving propylene with less than 5% mol of propane. Table 4 shows the flow summary table made with reflux of 8% on the second distillation column. 
+Table 6 represents the different problems that the plant said they were observing and the difference that our simulations were observing. After multiple iterations, choosing an impurity of 10% mol and an increase in reflux rate of 8% on the second tower, we were able to mimic to the best of our abilities the issues observed in the plant. 
+
+
+In order to meet the standard of 99% wt purity while maintaining a high production of cumene, we increased the temperature of the pump P-801 from 30 to 50 bar and decreased the temperature of the reactants coming out of the heater H-801 to 300 C. We also decreased the reflux of tower 1 to 0.3 and decreased the reflux of tower 2 to 0.6. We were able to produce 11.2 tonnes/h of cumene with a purity of 99.05% wt.
+
 ### Stream Table from book - Unit 800
 
 Production of Cumene was found to be **11.08 tonne per hour** at a **99.55% mass purity**.<br>
