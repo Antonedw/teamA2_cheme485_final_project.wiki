@@ -1,10 +1,10 @@
-# Contents
-[Letter of Transmittal]
-[Title Page]
-* [Abstract]
-* [Table of Contents]
-* [Introduction]
-* [Results]
+# Contents  
+[Letter of Transmittal]  
+[Title Page]  
+[Abstract]  
+[Table of Contents]  
+[Introduction]  
+[Results]  
 * [Discussion]
 * [Conclusions]
 * [Recommendations]
