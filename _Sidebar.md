@@ -1,5 +1,5 @@
 # Contents  
-*[Letter of Transmittal]  
+- [Letter of Transmittal]  
 *[Title Page]  
 *[Abstract]  
 *[Table of Contents]  
