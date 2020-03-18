@@ -110,3 +110,6 @@ The CAPCOST sheet used to make these estimations is provided [here](https://gith
 **still need to CAPCOST s the addition of new equipment after modifications are made 
 
 # Equipment Summary
+
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/equipment_summary_p1.png" width = 6000><br>
+<img src = "https://github.com/Antonedw/teamA2_cheme485_final_project/blob/master/equipment_summary_p2.png" width = 6000><br>
