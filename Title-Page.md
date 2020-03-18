@@ -1,9 +1,9 @@
 # Multi-variable Optimization of a Cumene Production Plant (Unit 800)
-Authors: 
-Edwin Antonio
-Georges Camille Motchoffo Simo
-Bri Stokes
-Emily Thomas
+Authors:   
+- Edwin Antonio
+- Georges Camille Motchoffo Simo
+- Bri Stokes
+- Emily Thomas
 
 ChemE 485: Process Design I
 
