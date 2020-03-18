@@ -1,9 +1,9 @@
 # Contents
 
-*[Letter of Transmittal]
-*[Title Page]
-*[Abstract]
-*[Table of Contents]
+* [Letter of Transmittal]
+* [Title Page]
+* [Abstract]
+* [Table of Contents]
 
 [Letter of Transmittal] https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Letter-of-Transmittal
 [Title Page] https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Title-Page
