@@ -32,6 +32,6 @@
 
 [6.0 References](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/6.0-References)
 
-[A. Appendix](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Appendix)
+[7.0 Appendix](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Appendix)
 
-[B. Equations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Equations)
+[8.0] Equations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Equations)
