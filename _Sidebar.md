@@ -6,8 +6,7 @@
 [1.0 Introduction][Introduction]<br> 
 [2.0 Results][Results]<br> 
 [3.0 Discussion][Discussion]<br>
-[4.0 Conclusions][Conclusions]<br>
-[5.0 Recommendations][Recommendations]<br>
+[4.0 Conclusions and Recommendations][Conclusions]<br>
 [6.0 References][References]<br>
 [7.0 Appendix][Appendix]<br>
 [8.0 Equations][Equations]<br>
@@ -20,7 +19,6 @@
 [Results]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/2.0-Results
 [Discussion]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion
 [Conclusions]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusions-and-Recommendations
-[Recommendations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/5.0-Recommendations
 [References]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/6.0-References
 [Appendix]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/7.0-Appendix
 [Equations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/8.0-Equations
