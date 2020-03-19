@@ -1,6 +1,6 @@
 # Contents  
-* [Letter of Transmittal]  
-* [Title Page]  
+* 0.0[Letter of Transmittal]  
+* 0.1[Title Page]  
 * [Abstract]  
 * [Table of Contents]  
 * [Introduction]  
@@ -9,7 +9,6 @@
 * [Conclusions]
 * [Recommendations]
 * [References]
-* [Other Sections]
 * [Appendix]
 * [Equations]
 
