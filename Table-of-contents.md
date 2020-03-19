@@ -1,12 +1,12 @@
 [0.0 Letter of Transmittal](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.0-Letter-of-Transmittal)
 
->0.1 Title Page 
+[>0.1 Title Page](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.1-Title-Page) 
 
->0.2 Abstract 
+[>0.2 Abstract](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.2-Abstract)
 
-1.0 Introduction 
+[1.0 Introduction](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/1.0-Introduction)
 
-2.0 Results 
+[2.0 Results](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/2.0-Results)
 
 >2.1 Process Flow Diagram 
 
@@ -18,7 +18,7 @@
 
 >2.5 Equipment Summary 
 
-3.0 Discussion 
+[3.0 Discussion](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion) 
 
 >3.1 Reactor Optimization
 
@@ -26,8 +26,12 @@
 
 > 3.3 Utilities and Costing
 
-4.0 Conclusion 
+[4.0 Conclusion](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusion) 
 
-5.0 Recommendations 
+[5.0 Recommendations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/5.0-Recommendations) 
 
-6.0 References 
+[6.0 References](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/6.0-References)
+
+[A. Appendix](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Appendix)
+
+[B. Equations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Equations)
