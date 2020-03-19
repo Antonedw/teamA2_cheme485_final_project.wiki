@@ -1,16 +1,16 @@
-# Contents  
-* [0.1 Letter of Transmittal][Letter of Transmittal]  
-* 0.1 [Title Page]  
-* [Abstract]  
+# Quick Guide
+* [0.0 Letter of Transmittal][Letter of Transmittal]  
+* [0.1 Title Page][Title Page]    
+* [9.2 Abstract][Abstract]  
+* [1.0 Introduction][Introduction] 
+* [2.0 Results][Results]  
+* [3.0 Discussion][Discussion]
+* [4.0 Conclusions][Conclusions]
+* [5.0 Recommendations][Recommendations]
+* [6.0 References][References]
+* [7.0 Appendix][Appendix]
+* [8.0 Equations][Equations]
 * [Table of Contents]  
-* [Introduction]  
-* [Results]  
-* [Discussion]
-* [Conclusions]
-* [Recommendations]
-* [References]
-* [Appendix]
-* [Equations]
 
 [Letter of Transmittal]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.0-Letter-of-Transmittal
 [Title Page]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.1-Title-Page
