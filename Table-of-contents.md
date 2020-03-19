@@ -1,8 +1,8 @@
 [0.0 Letter of Transmittal](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.0-Letter-of-Transmittal)
 
-[>0.1 Title Page](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.1-Title-Page) 
+>[0.1 Title Page](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.1-Title-Page) 
 
-[>0.2 Abstract](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.2-Abstract)
+>[0.2 Abstract](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.2-Abstract)
 
 [1.0 Introduction](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/1.0-Introduction)
 
