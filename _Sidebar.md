@@ -2,7 +2,7 @@
 [0.0 Letter of Transmittal][Letter of Transmittal] <br> 
 [0.1 Title Page][Title Page] <br>
 [0.2 Abstract][Abstract]<br>
-[0.3 Table of Contents][Table of Contents]<br>
+[0.3 Contents]<br>
 [1.0 Introduction][Introduction]<br> 
 [2.0 Results][Results]<br> 
 [3.0 Discussion][Discussion]<br>
@@ -15,7 +15,7 @@
 [Letter of Transmittal]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.0-Letter-of-Transmittal
 [Title Page]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.1-Title-Page
 [Abstract]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.2-Abstract
-[Table of Contents]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.3-Table-of-contents
+[Table of Contents]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/0.3-Contents
 [Introduction]: https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/1.0-Introduction
 [Results]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/2.0-Results
 [Discussion]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion
