@@ -23,6 +23,6 @@
 [Conclusions]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusion
 [Recommendations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/5.0-Recommendations
 [References]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/6.0-References
-[Other Sections]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Other-Sections
-[Appendix]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Appendix
-[Equations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/Equations
+[Other Sections]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/C-Other-Sections
+[Appendix]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/A-Appendix
+[Equations]:https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/B-Equations
