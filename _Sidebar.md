@@ -2,7 +2,7 @@
 [0.0 Letter of Transmittal][Letter of Transmittal] <br> 
 [0.1 Title Page][Title Page] <br>
 [0.2 Abstract][Abstract]<br>
-[0.3 Contents]<br>
+[0.3 Contents][Table of Contents]<br>
 [1.0 Introduction][Introduction]<br> 
 [2.0 Results][Results]<br> 
 [3.0 Discussion][Discussion]<br>
