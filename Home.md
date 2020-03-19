@@ -26,9 +26,9 @@
 
 > [3.3 Utilities and Costing](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion#33-costing-)
 
-[4.0 Conclusion](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusion) 
+[4.0 Conclusions and Recommendations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusions-and-Recommendations) 
 
-[5.0 Recommendations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/5.0-Recommendations) 
+[5.0 Environmental and Safety Concerns](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/5.0-Environmental-and-Safety-Concerns)
 
 [6.0 References](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/6.0-References)
 
