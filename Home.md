@@ -24,7 +24,7 @@
 
 >[3.2 Distillation Column Optimization](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion#32-column-optimization)
 
-> [3.3 Utilities and Costing](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion#33-costing-)
+> [3.3 Utilities and Costing](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/3.0-Discussion#33-costing)
 
 [4.0 Conclusions and Recommendations](https://github.com/Antonedw/teamA2_cheme485_final_project/wiki/4.0-Conclusions-and-Recommendations) 
 
